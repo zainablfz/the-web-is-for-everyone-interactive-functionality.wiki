@@ -1,5 +1,10 @@
 # Table of Contents
-
+* [Code Conventies](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#code-conventies)
+* [Custom Properties](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#custom-properties)
+* [Het aanmaken van de server](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#het-aanmaken-van-de-server)
+* [POST-data interactie](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#post-data-interactie)
+* [UI-states](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#ui-states)
+* [Progressive Enhancement](https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/wiki/3-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-Bouwen#progressive-enhancement)
 
 
 # Code Conventies
