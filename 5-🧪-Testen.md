@@ -55,3 +55,16 @@ Dit wordt totaal niet ondersteund, maar wat houd het element eigenlijk precies i
 
 
 Veel modernere browsers hebben dit al toegankelijk maken, maar bij oudere niet. Dit heeft er waarschijnlijk mee te maken dat veel oudere browser geen ingebouwde tijd en agenda display hebben waarin je deze data kan selecteren.
+
+# Testen van functionaliteit
+
+Ik heb mijn website op browserstack getest op verschillende devices. Hierbij is het doel dat de website 'acceptabel' is, dus functioneel en vertouwelijk
+
+
+
+### Iphone 7 | Safari
+
+
+<img width="375" alt="Scherm­afbeelding 2024-04-05 om 01 37 34" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/c4f01f3b-5e59-45af-8308-f78c2a37eed4">
+
+Hierbij doet de web
