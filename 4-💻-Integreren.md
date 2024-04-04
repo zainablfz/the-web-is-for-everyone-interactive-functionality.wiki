@@ -1,1 +1,1 @@
-Ik heb mijn website online gezet door mijn repository te koppelen met[Cyclic](cyclic.sh). Ik heb het gedeployeerd en daaruit heb ik een link gekregen waar mijn website staat op de render server: https://the-web-is-for-everyone.onrender.com/.
+Ik heb mijn website online gezet door mijn repository te koppelen met Cyclic. Ik heb het deployed en daaruit heb ik een link gekregen waar mijn website nu live staat op de cyclic server: https://friendly-pants-fawn.cyclic.app/.
