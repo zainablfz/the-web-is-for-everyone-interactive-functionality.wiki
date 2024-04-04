@@ -117,6 +117,51 @@ app.post('/article/:slug', (request, response) => {
 
 * `response.redirect(301, /article/${request.params.slug})`: Deze regel leidt de gebruiker om naar een andere URL, waarschijnlijk om na de POST-actie terug te gaan naar de pagina van het artikel waarop de actie is uitgevoerd.
 
+## `Index.ejs` bestand
+
+``` HTML
+  <ul class="homepage">
+    <% articles.forEach(article => { %>
+    <li class="home-article">
+      <img src="<%=article.jetpack_featured_media_url%>" />
+      <h2><%- article.title.rendered %></h2>
+      <time>
+        <%= new Date(article.date).getDate() %>/<%= new
+        Date(article.date).getMonth() %>/<%= new
+        Date(article.date).getFullYear() %>
+      </time>
+      <span><%= article.shares %> keer gedeeld</span>
+      <p><%- article.excerpt.rendered %></p>
+      <a href="/article/<%= article.slug %>">Lees meer...</a>
+    </li>
+    <% }) %>
+  </ul>
+
+```
+
+## `Article.ejs` bestand
+
+``` HTML
+
+  <article class="detail-article">
+    <h2><%- article.title.rendered %></h2>
+    <img src="<%=article.jetpack_featured_media_url%>">
+      <div class="detail-article">
+        <span><%= new Date(article.date).getDate() %>/<%= new Date(article.date).getMonth() %>/<%= new
+      Date(article.date).getFullYear() %></span>
+        <form action="/article/<%= article.slug %>" method="post">
+          <input type="hidden" name="slug" value="<%= article.slug %>">
+          <!-- <label for="share"><span><%= article.shares %> keer gedeeld</span></label> -->
+          <button type="submit" class="deel-button" id="share"><span>Like dit artikel</span></button>
+        </form>
+      </div>
+      
+    </p>
+    <%- article.content.rendered %>
+  </article>
+
+```
+
 # UI-states 
 
 # Progressive Enhancement
