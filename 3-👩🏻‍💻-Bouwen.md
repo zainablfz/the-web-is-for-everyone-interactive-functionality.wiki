@@ -98,6 +98,22 @@ app.listen(app.get('port'), function () {
 
 # POST-data interactie
 
+Ik heb voor de interactie voor het posten van data een deelbutton gemaakt, die registreert wanneer de gebruiker op deze button klikt om de link van het artikel te kopiëren. Op de homepagina op elke artikel wordt de aantal keer dat een artikel is gedeeld getoond . Dit ziet er als volgt uit: 
+
+**Zero state**
+
+<img width="350" alt="Scherm­afbeelding 2024-04-05 om 00 27 00" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/dc65a61b-b2bc-451c-8590-94ec2ecac360">
+
+**De gebruiker klikt op de button**
+
+
+**De gebruiker kan op de homepagina bekijken hoeveel er gedeeld is en die van hem/haar is toegevoegd**
+
+<img width="350" alt="Scherm­afbeelding 2024-04-05 om 00 29 54" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/1a172369-631e-4805-9867-c780945531f5">
+
+
+
+
 Voor onze interactie moeten we gebruik maken van twee API's: WordPress en Directus. Het proces hiervoor is behoorlijk ingewikkeld, maar gelukkig heeft onze docent Justus al een POST- en GET-route voor ons opgezet die we kunnen gebruiken in onze code. Hij heeft de [map functie](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) gebruikt om door de data te gaan en heeft ook [Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) toegepast.
 
 ``` JavaScript
@@ -205,6 +221,8 @@ De share button krijgt verschillende states, deze heb ik ook gehanteerd in mijn 
 
 # Progressive Enhancement
 
+## Eerste laag | Core functionality
+
 Ik ben begonnen met het maken van de eerste laag, de HTML. Ik heb zo semantisch mogelijk de HTML opgezet. Dit zorgt ervoor dat de (main) content te lezen is op de website en het acceptabel is per browser/device, oftewel dat de website functioneel is en vertrouwelijk.
 
 ## Homepagina
@@ -257,3 +275,10 @@ Hierbij bestaat de homepagina uit `articles` in een lijst, waarbij in de article
 ```
 
 Hierbij bestaat de detailpagina van een artikel uit een `h2`, `img`, `div`, `span`, een `form` met daarin een `input` en `label`, `button` met daarin een `svg` en een `p`. 
+
+## Tweede laag | Usability
+
+Vervolgens ben ik de basic CSS gaan toevoegen, zoals de `padding`, `margin`, `width`, etc.
+
+## Derde laag | Enhancement
+
