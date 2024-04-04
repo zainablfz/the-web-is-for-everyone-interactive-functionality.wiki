@@ -215,6 +215,8 @@ Ik ben begonnen met het maken van de eerste laag, de HTML. Ik heb zo semantisch 
 
 ```
 
+Hierbij bestaat de homepagina uit `articles` in een lijst, waarbij in de articles een `img`, `h2`, `time`, `span`, `p` en `a` element(en) in heeft. 
+
 ## Detailpagina
 
 ``` HTML 
@@ -239,3 +241,5 @@ Ik ben begonnen met het maken van de eerste laag, de HTML. Ik heb zo semantisch 
   </article>
 
 ```
+
+Hierbij bestaat de detailpagina van een artikel uit een `h2`, `img`, `div`, `span`, een `form` met daarin een `input` en `label`, `button` met daarin een `svg` en een `p`. 
