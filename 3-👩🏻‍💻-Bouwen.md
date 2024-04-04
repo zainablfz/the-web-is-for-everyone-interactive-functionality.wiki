@@ -190,3 +190,52 @@ De share button krijgt verschillende states, deze heb ik ook gehanteerd in mijn 
 ```
 
 # Progressive Enhancement
+
+Ik ben begonnen met het maken van de eerste laag, de HTML. Ik heb zo semantisch mogelijk de HTML opgezet. Dit zorgt ervoor dat de (main) content te lezen is op de website en het acceptabel is per browser/device, oftewel dat de website functioneel is en vertrouwelijk.
+
+## Homepagina
+
+``` HTML 
+  <ul class="homepage">
+    <% articles.forEach(article => { %>
+    <li class="home-article">
+      <img src="<%=article.jetpack_featured_media_url%>" />
+      <h2><%- article.title.rendered %></h2>
+      <time>
+        <%= new Date(article.date).getDate() %>/<%= new
+        Date(article.date).getMonth() %>/<%= new
+        Date(article.date).getFullYear() %>
+      </time>
+      <span><%= article.shares %> keer gedeeld</span>
+      <p><%- article.excerpt.rendered %></p>
+      <a href="/article/<%= article.slug %>">Lees meer...</a>
+    </li>
+    <% }) %>
+  </ul>
+
+```
+
+## Detailpagina
+
+``` HTML 
+  <a href="/">Terug naar het overzicht</a>
+  <article class="detail-article">
+    <h2><%- article.title.rendered %></h2>
+    <img src="<%=article.jetpack_featured_media_url%>">
+      <div class="detail-article">
+        <span><%= new Date(article.date).getDate() %>/<%= new Date(article.date).getMonth() %>/<%= new
+      Date(article.date).getFullYear() %></span>
+        <form action="/article/<%= article.slug %>" method="post">
+          <input type="hidden" name="slug" value="<%= article.slug %>">
+          <!-- <label for="share"><span><%= article.shares %> keer gedeeld</span></label> -->
+          <button type="submit" class="deel-button" id="share"><span>Deel</span><svg class="share" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15" height="15" viewBox="0 0 48 48">
+<path d="M 35.478516 5.9804688 A 2.0002 2.0002 0 0 0 34.085938 9.4140625 L 35.179688 10.507812 C 23.476587 10.680668 14 20.256715 14 32 A 2.0002 2.0002 0 1 0 18 32 C 18 22.427546 25.627423 14.702715 35.154297 14.517578 L 34.085938 15.585938 A 2.0002 2.0002 0 1 0 36.914062 18.414062 L 41.236328 14.091797 A 2.0002 2.0002 0 0 0 41.228516 10.900391 L 36.914062 6.5859375 A 2.0002 2.0002 0 0 0 35.478516 5.9804688 z M 12.5 6 C 8.9338464 6 6 8.9338464 6 12.5 L 6 35.5 C 6 39.066154 8.9338464 42 12.5 42 L 35.5 42 C 39.066154 42 42 39.066154 42 35.5 L 42 28 A 2.0002 2.0002 0 1 0 38 28 L 38 35.5 C 38 36.903846 36.903846 38 35.5 38 L 12.5 38 C 11.096154 38 10 36.903846 10 35.5 L 10 12.5 C 10 11.096154 11.096154 10 12.5 10 L 20 10 A 2.0002 2.0002 0 1 0 20 6 L 12.5 6 z"></path>
+</svg></button>
+        </form>
+      </div>
+      
+    </p>
+    <%- article.content.rendered %>
+  </article>
+
+```
