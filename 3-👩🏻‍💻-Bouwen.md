@@ -164,14 +164,25 @@ app.post('/article/:slug', (request, response) => {
 
 # UI-states 
 
-De share button krijgt verschillende states, zodat de gebruiker genoeg feedback krijgt tijdens het gebruiken van deze button. 
-De verschillende states zijn: 
+De share button krijgt verschillende states, deze heb ik ook gehanteerd in mijn code als volgt:
 
-* Default/enabled state
-* Hover state
-* Pressed state
-* Success state 
-* Disabled state 
+``` CSS 
 
+.deel-button:hover {
+  background-color: var(--accent-color-1);
+  color: white;
+  transform: scale(1.05);
+
+  & .share {
+    fill: white;
+  }
+}
+
+.deel-button:active {
+  background-color: var(--accent-color-2);
+  border: 2px solid var(--accent-color-2);
+}
+
+```
 
 # Progressive Enhancement
