@@ -1,3 +1,12 @@
+# Table of Contents
+
+
+
+# Code Conventies
+
+# Custom Properties
+
+
 # Het aanmaken van de server 
 
 **Setup**
