@@ -183,6 +183,10 @@ De share button krijgt verschillende states, deze heb ik ook gehanteerd in mijn 
   border: 2px solid var(--accent-color-2);
 }
 
+.deel-button:focus {
+  border: 2px solid var(--active-color-3);
+}
+
 ```
 
 # Progressive Enhancement
