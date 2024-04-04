@@ -104,11 +104,15 @@ Ik heb voor de interactie voor het posten van data een deelbutton gemaakt, die r
 
 <img width="350" alt="Scherm­afbeelding 2024-04-05 om 00 27 00" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/dc65a61b-b2bc-451c-8590-94ec2ecac360">
 
+***
+
 **De gebruiker klikt op de button**
 
 <img width="334" alt="Scherm­afbeelding 2024-04-05 om 01 21 04" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/1663fc46-a1f7-4a46-932a-35ece79bad94">
 
 
+
+***
 
 
 **De gebruiker kan op de homepagina bekijken hoeveel er gedeeld is en die van hem/haar is toegevoegd**
@@ -118,6 +122,7 @@ Ik heb voor de interactie voor het posten van data een deelbutton gemaakt, die r
 
 
 
+### Uitleg van de code 
 Voor onze interactie moeten we gebruik maken van twee API's: WordPress en Directus. Het proces hiervoor is behoorlijk ingewikkeld, maar gelukkig heeft onze docent Justus al een POST- en GET-route voor ons opgezet die we kunnen gebruiken in onze code. Hij heeft de [map functie](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) gebruikt om door de data te gaan en heeft ook [Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) toegepast.
 
 ``` JavaScript
@@ -140,8 +145,6 @@ app.post('/article/:slug', (request, response) => {
 })
 
 ```
-
-### Uitleg van de code 
 
 * `app.post('/article/:slug', (request, response) => { ... })`: Dit definieert een POST-handler voor verzoeken naar de URL die overeenkomt met /article/:slug, waarbij :slug een variabele is die wordt gebruikt om een specifiek artikel aan te duiden.
 
