@@ -66,8 +66,12 @@ Voor de volgende keer zou ik beter moeten kijken hoe ik ervoor zorg dat de foto'
 ### Iphone 7 | Safari
 
 Hierbij doet de website het zoals het hoort, alleen wordt de redpers logo niet geladen. 
+
 <img width="375" alt="Scherm­afbeelding 2024-04-05 om 01 37 34" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/c4f01f3b-5e59-45af-8308-f78c2a37eed4">
 <img width="386" alt="Scherm­afbeelding 2024-04-05 om 01 53 36" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/a6353c23-81ea-4b0b-967f-06004e00a722">
+
+***
+
 
 
 ### Windows X | Firefox v30
@@ -75,14 +79,22 @@ Hierbij doet de website het zoals het hoort, alleen wordt de redpers logo niet g
 Hier wordt de content goed en overzichtelijk geladen zoals het hoort en is de styling van de button veranderd, maar dit is niet erg want je ziet nog steeds dat het een button is en het is acceptabel. Echter wordt de redpers logo en foto van het artikel niet geladen. 
 <img width="981" alt="Scherm­afbeelding 2024-04-05 om 01 50 08" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/8d9c2dda-fe30-4cc3-a13e-cf523273ebab">
 
+***
+
+
 ### Google Pixel 2 | Chrome
 
 Hier doet de website het zoals het zou moeten doen. 
+
 <img width="355" alt="Scherm­afbeelding 2024-04-05 om 01 36 50" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/8edebb82-a486-4f11-8f33-0adfb951ccc8">
+
+***
+
 
 ### Samsung Galaxy Tab S7 | Edge
 
 Hier doet de website het ook zoals het zou moeten doen. 
+
 <img width="447" alt="Scherm­afbeelding 2024-04-05 om 01 54 06" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/418039b4-f624-4503-ba47-753bb5451d25">
 
 
