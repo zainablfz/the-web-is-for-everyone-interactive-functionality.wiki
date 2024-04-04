@@ -81,6 +81,15 @@ app.listen(app.get('port'), function () {
 
 ```
 
+### Uitleg van de code 
+
+* app.post('/article/:slug', (request, response) => { ... }): Dit definieert een POST-handler voor verzoeken naar de URL die overeenkomt met /article/:slug, waarbij :slug een variabele is die wordt gebruikt om een specifiek artikel aan te duiden.
+
+* fetchJson(${directus_url}?filter[slug][_eq]=${request.params.slug}).then(({ data }) => { ... }): Deze regel roept een functie fetchJson aan om gegevens op te halen van een externe bron, waarschijnlijk een API die wordt aangeduid door directus_url. Het gebruikt een querystringparameter om te filteren op een specifieke slug die wordt meegegeven in het verzoek.
+
+* fetchJson(${directus_url}/${data[0]?.id ? data[0].id : ''}, { ... }).then((result) => { ... }): Hier wordt een tweede aanroep van fetchJson gedaan, waarbij een PATCH- of POST-verzoek wordt gemaakt, afhankelijk van of er gegevens zijn opgehaald in het vorige verzoek. Het doel lijkt te zijn om gegevens naar een bepaalde URL te sturen met een JSON-body.
+
+* response.redirect(301, /article/${request.params.slug}): Deze regel leidt de gebruiker om naar een andere URL, waarschijnlijk om na de POST-actie terug te gaan naar de pagina van het artikel waarop de actie is uitgevoerd.
 
 
 # POST-data interactie
