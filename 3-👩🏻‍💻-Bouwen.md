@@ -282,3 +282,15 @@ Vervolgens ben ik de basic CSS gaan toevoegen, zoals de `padding`, `margin`, `wi
 
 ## Derde laag | Enhancement
 
+Voor de derde laag heb ik de share button enhanced met JavaScript, hierbij wordt er een classlist toegevoegd met de tekst "Gekopieerd". Dit zorgt ervoor dat de gebruiker feedback krijgt tijdens het kopiëren van de link wanneer dit gelukt is. 
+
+``` JavaScript
+document.addEventListener("DOMContentLoaded", function() {
+    const copyButton = document.querySelector(".deel-button");
+    const copiedButton = document.querySelector(".copied");
+
+    copyButton.addEventListener('click', function () {
+        copiedButton.classList.add("copied");
+    });
+});
+```
