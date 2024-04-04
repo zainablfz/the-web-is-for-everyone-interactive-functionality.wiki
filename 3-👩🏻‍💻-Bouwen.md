@@ -106,6 +106,10 @@ Ik heb voor de interactie voor het posten van data een deelbutton gemaakt, die r
 
 **De gebruiker klikt op de button**
 
+<img width="334" alt="Scherm­afbeelding 2024-04-05 om 01 21 04" src="https://github.com/zainablfz/the-web-is-for-everyone-interactive-functionality/assets/144009548/1663fc46-a1f7-4a46-932a-35ece79bad94">
+
+
+
 
 **De gebruiker kan op de homepagina bekijken hoeveel er gedeeld is en die van hem/haar is toegevoegd**
 
